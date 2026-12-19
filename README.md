@@ -9,7 +9,7 @@ Each write-up covers the challenge, the recon, the full solve with commands and 
 | Year | Event | Solved | Write-ups |
 |------|-------|--------|-----------|
 | 2026 | cruXipher 2026 | 8 challenges · 650 pts | [2026/cruXipher](2026/cruXipher) |
-| 2026 | UniHack 2026 | 8 challenges | [2026/UniHack](2026/UniHack) |
+| 2026 | UniHack 2026 | 9th / 43 · 2792 pts | [2026/UniHack](2026/UniHack) |
 
 ## 📂 Structure
 
@@ -17,9 +17,12 @@ Each write-up covers the challenge, the recon, the full solve with commands and 
 ctf-writeups/
 ├── TEMPLATE.md              ← copy this for every new challenge
 └── 2026/
-    └── cruXipher/
+    ├── cruXipher/
+    │   ├── README.md        ← event index
+    │   └── forensics/  rev/  osint/  misc/  web/
+    └── UniHack/
         ├── README.md        ← event index
-        └── forensics/  rev/  osint/  misc/  web/
+        └── web/  crypto/  misc/
 ```
 
 ## 🛠️ Tools I use

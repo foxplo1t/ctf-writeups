@@ -1,6 +1,9 @@
-# UniHack 2026
+# Hellenic University Hack 2026 (UniHack)
 
-- **Team:** IHU_Serres
+- **Date:** December 19, 2026
+- **Organiser:** Hellenic Cybersecurity Team, with Greek university teams ([event site](https://huh.ctflib.eu/))
+- **Team:** IHU_Serres (International Hellenic University)
+- **Result:** 9th place / 43 teams · 2792 points · 7/26 solved
 - **Write-ups:** 8 challenges (6 web, 2 crypto, 1 misc/cloud)
 
 ## Write-ups
