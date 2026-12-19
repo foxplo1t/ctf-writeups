@@ -8,21 +8,21 @@
 | **Points** | 000 |
 | **Solved by** | foxplo1t (team IHU_Serres) |
 
-## 📝 Description
+## Description
 
 > Paste the challenge description here.
 
 Files / URL given: `...`
 
-## 🔍 Recon
+## Recon
 
 What did you notice first? What did you try?
 
-## 💡 Vulnerability
+## Vulnerability
 
 What was the weakness (e.g. SQL injection, weak RSA key, hidden data in a file)?
 
-## 🛠️ Exploit / Solution
+## Exploit / Solution
 
 Step-by-step, with commands and code:
 
@@ -34,12 +34,12 @@ Step-by-step, with commands and code:
 # solve script
 ```
 
-## 🚩 Flag
+## Flag
 
 ```
 FLAG{...}
 ```
 
-## 📚 What I learned
+## What I learned
 
 - ...

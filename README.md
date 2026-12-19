@@ -1,17 +1,17 @@
-# 🦊 CTF Write-ups
+# CTF Write-ups
 
 Write-ups for the Capture The Flag competitions I play with team **IHU_Serres** (International Hellenic University, Serres).
 
 Each write-up covers the challenge, the recon, the full solve with commands and scripts, the dead ends, and what I learned.
 
-## 🏁 Competitions
+## Competitions
 
 | Year | Event | Solved | Write-ups |
 |------|-------|--------|-----------|
 | 2026 | cruXipher 2026 | 8 challenges · 650 pts | [2026/cruXipher](2026/cruXipher) |
 | 2026 | UniHack 2026 | 9th / 43 · 2792 pts | [2026/UniHack](2026/UniHack) |
 
-## 📂 Structure
+## Structure
 
 ```
 ctf-writeups/
@@ -25,14 +25,14 @@ ctf-writeups/
         └── web/  crypto/  misc/
 ```
 
-## 🛠️ Tools I use
+## Tools I use
 
-Python (scapy, numpy, scipy, Pillow, fontTools, PyMuPDF) · Kali Linux · Wireshark · Nmap · vim · CyberChef
+Python (scapy, numpy, scipy, Pillow, fontTools, PyMuPDF) · Kali Linux · Burp Suite · curl · gcc · Wireshark · Nmap · vim · CyberChef
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 Everything here was done in legal CTF environments for learning purposes, and published after each event ended.
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/giannis-intzirtzis/) · [GitHub](https://github.com/foxplo1t)
+[LinkedIn](https://www.linkedin.com/in/giannis-intzirtzis/) · [GitHub](https://github.com/foxplo1t)
