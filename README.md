@@ -9,6 +9,7 @@ Each write-up covers the challenge, the recon, the full solve with commands and 
 | Year | Event | Solved | Write-ups |
 |------|-------|--------|-----------|
 | 2026 | cruXipher 2026 | 8 challenges · 650 pts | [2026/cruXipher](2026/cruXipher) |
+| 2026 | UniHack 2026 | 8 challenges | [2026/UniHack](2026/UniHack) |
 
 ## 📂 Structure
 
